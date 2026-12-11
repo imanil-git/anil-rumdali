@@ -1,6 +1,6 @@
 import React from "react";
-import anil from "../assets/anil.png";
-import simran from "../assets/simran.png"
+import anil from "../assets/FInal CV.pdf";
+import Anil from "../assets/anil.png"
 
 const Hero = () => {
   return (
@@ -9,10 +9,10 @@ const Hero = () => {
         <div className="grid hero">
           <div className="left flex">
             <div className="jost-personalPortfolio">
-              Hi I`m <span>Simran Shrestha</span>
+              Hi I`m <span>Anil Rumdali Rai</span>
             </div>
-            <div className="tag">Accoutant</div>
-            <p>I Love Accountanting and want to play with money</p>
+            <div className="tag">Software Developer</div>
+            <p>I Love making new website and host it.</p>
             <div>
               <a href={anil} download>
                 <button>
@@ -22,7 +22,7 @@ const Hero = () => {
             </div>
           </div>
           <div className="right flex">
-            <img src={simran} alt="simran.png" />
+            <img src={Anil} alt="simran.png" />
           </div>
         </div>
       </section>
@@ -34,7 +34,7 @@ const Hero = () => {
             <i className="fa-solid fa-award"></i>
           </div>
           <div>
-            <span>BBA</span>
+            <span>Bsc. CSIT</span>
             <p>Graduation</p>
           </div>
         </div>
