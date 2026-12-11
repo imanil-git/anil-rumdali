@@ -1,5 +1,5 @@
 import React from "react";
-import simran from "../assets/simran.png";
+import simran from "../assets/anil.png";
 import Title from "./Title";
 
 const About = () => {
@@ -11,7 +11,7 @@ const About = () => {
           <img src={simran} alt="simran.png" />
         </div>
         <div className="my-bio container">
-          <h2 className="jost-personalPortfolio">Simran Shrestha</h2>
+          <h2 className="jost-personalPortfolio">Anil Rumdali Rai</h2>
           <p>
             Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eaque sunt
             nam iste, ratione officia recusandae quos et amet blanditiis ut
@@ -24,13 +24,13 @@ const About = () => {
             reiciendis? Eum sapiente placeat velit magni nam inventore,
             explicabo consequuntur adipisci expedita officiis.
           </p>
-          <p>Sydney, Australia</p>
+          <p>Itahari-19, Sunsari</p>
           <div>
             <div className="tag">Interest</div>
             <div className="flex">
-              <span>Accounting</span>
-              <span>Eating</span>
-              <span>Watching Series</span>
+              <span>Software Developing</span>
+              <span>Researching</span>
+              <span>Reading Books</span>
             </div>
           </div>
         </div>
